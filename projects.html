@@ -2179,6 +2179,106 @@
             </div>
         </article>
 
+        <!-- ── Social Skills ── -->
+        <article class="proj-entry reveal" data-category="opensource">
+            <div class="proj-sidebar">
+                <p class="proj-category">Open Source · AI Agent Skills · Claude Code Plugin</p>
+                <h2 class="proj-title-main">Social Skills</h2>
+                <span class="proj-status live">Published</span>
+                <div class="proj-links-sidebar">
+                    <a href="https://github.com/Zubs/social-skills" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+            </div>
+
+            <div class="proj-main">
+                <p class="proj-headline">"Two skills that teach AI coding agents to write social posts for each platform
+                    and make short videos based on what already works in your niche."</p>
+
+                <div class="proj-desc-body">
+                    <p>
+                        Social Skills takes you from "we should post about this" to a post you can copy, with
+                        pictures or a video if you want them. It works in Claude Code, OpenCode, Codex, Gemini CLI,
+                        Cursor and other agents that read <code style="font-size:0.78rem;color:var(--accent)">SKILL.md</code> files, and installs with
+                        <code style="font-size:0.78rem;color:var(--accent)">npx skills add Zubs/social-skills</code> or as a Claude Code plugin.
+                    </p>
+                    <p>
+                        <strong>social-posts</strong> writes a separate version for each platform you name, using
+                        the voice, facts and visual style already in your project. <strong>short-video</strong>
+                        studies the biggest accounts in your niche and their top videos, recommends one format with
+                        the evidence, and waits for your answer before making an original video with your real
+                        product.
+                    </p>
+                    <p>
+                        Videos are rendered from a web page. The page defines a function that draws any given
+                        moment, and a Python script photographs it frame by frame in a headless browser and pipes
+                        the pictures to ffmpeg. Nothing plays in real time, so a slow computer produces the same
+                        video as a fast one. Neither skill posts anything: you get drafts and files, and you decide
+                        what goes out.
+                    </p>
+                </div>
+
+                <div class="proj-meta-row">
+                    <div class="proj-meta-cell">
+                        <p class="proj-meta-key">Role</p>
+                        <p class="proj-meta-val">Author &amp; Maintainer</p>
+                    </div>
+                    <div class="proj-meta-cell">
+                        <p class="proj-meta-key">Distribution</p>
+                        <p class="proj-meta-val">skills CLI · Claude Code plugin · MIT</p>
+                    </div>
+                    <div class="proj-meta-cell">
+                        <p class="proj-meta-key">Stack</p>
+                        <p class="proj-meta-val">Python · JavaScript · ffmpeg · Markdown</p>
+                    </div>
+                </div>
+
+                <div class="proj-block">
+                    <p class="proj-block-label">How the Video Skill Works</p>
+                    <ul class="feature-list">
+                        <li>Brief: reads the project for the product, audience and look, and asks only for what is
+                            missing
+                        </li>
+                        <li>Research: looks at 10 of the biggest accounts it can find per niche and the top 10 videos
+                            of each
+                        </li>
+                        <li>Ranks videos by likes per 100 views as well as by views, because views can be bought</li>
+                        <li>Recommendation: picks one format, shows the evidence and stops for approval</li>
+                        <li>Making: captures the real product with made-up data, then adds captions, a pointer,
+                            camera moves and an original tune
+                        </li>
+                        <li>Checking: size, length, loudness and frames, then an MP4 handed over with alt text</li>
+                    </ul>
+                </div>
+
+                <div class="proj-block">
+                    <p class="proj-block-label">Engineering Decisions</p>
+                    <ul class="feature-list">
+                        <li>Every frame depends only on its time, so renders are repeatable</li>
+                        <li>Window recording on Windows, macOS and Linux (X11)</li>
+                        <li>The tune and its sound effects are generated in Python from a small JSON cues file</li>
+                        <li>A smoke test builds a short video and a still on Windows, macOS and Linux in GitHub
+                            Actions
+                        </li>
+                        <li>Borrows structure and pace from other videos, never their footage, music or words</li>
+                    </ul>
+                </div>
+
+                <div class="proj-block">
+                    <p class="proj-block-label">Technologies</p>
+                    <div class="tech-chips">
+                        <span class="tech-chip primary">Agent Skills</span>
+                        <span class="tech-chip primary">Claude Code</span>
+                        <span class="tech-chip primary">Python</span>
+                        <span class="tech-chip">JavaScript</span>
+                        <span class="tech-chip">ffmpeg</span>
+                        <span class="tech-chip">Headless Chromium</span>
+                        <span class="tech-chip">NumPy</span>
+                        <span class="tech-chip">GitHub Actions</span>
+                    </div>
+                </div>
+            </div>
+        </article>
+
         <!-- ── DSA Practice ── -->
         <article class="proj-entry reveal" data-category="fundamentals">
             <div class="proj-sidebar">
