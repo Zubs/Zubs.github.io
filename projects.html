@@ -1349,77 +1349,75 @@
             </div>
         </article>
 
-        <!-- ── Kueri ── -->
+        <!-- ── RowGlide ── -->
         <article class="proj-entry reveal" data-category="product">
             <div class="proj-sidebar">
                 <p class="proj-category">Product · Developer Tool</p>
-                <h2 class="proj-title-main">Kueri</h2>
-                <span class="proj-status building">Building</span>
+                <h2 class="proj-title-main">RowGlide</h2>
+                <span class="proj-status building">Waitlist</span>
                 <div class="proj-links-sidebar">
-                    <a href="https://kueriapp.netlify.app/" target="_blank" rel="noopener">Live preview ↗</a>
+                    <a href="https://rowglide.app" target="_blank" rel="noopener">Join the waitlist ↗</a>
                 </div>
             </div>
 
             <div class="proj-main">
-                <p class="proj-headline">"TablePlus meets Cursor — an AI-native desktop database client for
-                    developers."</p>
+                <p class="proj-headline">"The database client that knows your data: fast at the basics, with an
+                    assistant that reads your schema, statistics and query plans."</p>
 
 
                 <div class="proj-desc-body">
                     <p>
-                        Most database clients are UI wrappers around SQL. Kueri is an IDE-style tool — you can write
-                        queries the traditional way, or describe what you want in plain English and let the AI
-                        generate and explain the SQL. It's positioned at the intersection of developer tooling and
-                        AI assistance, for teams that already know SQL but want to move faster.
+                        RowGlide is a desktop database client for browsing, editing and changing databases quickly,
+                        even with the assistant switched off. Rows stream in as they load, and every edit shows its
+                        exact SQL before it saves. When you're stuck, you can ask an assistant that works from your
+                        real schema, relations, row counts, indexes and query plans, not just table names.
                     </p>
                     <p>
-                        Built during a focused 10-day pivot from concept to MVP. Currently in active development,
-                        with a pre-seed pitch deck, AI cost-reduction roadmap, and launch strategy in progress.
-                        Supports PostgreSQL, MySQL, MongoDB, and SQLite.
+                        It is built to be safe by default. Each save is one transaction, production connections
+                        ask you to type the database name, and the assistant never runs a change itself. The app
+                        connects straight from your machine to your database, and each connection has its own
+                        setting for what the assistant may see.
+                    </p>
+                    <p>
+                        RowGlide is still being built, and the waitlist is open at
+                        <a href="https://rowglide.app" target="_blank" rel="noopener" style="color:var(--accent)">rowglide.app</a>
+                        ahead of a private beta for macOS and Windows.
                     </p>
                 </div>
 
                 <div class="proj-meta-row">
                     <div class="proj-meta-cell">
                         <p class="proj-meta-key">Role</p>
-                        <p class="proj-meta-val">Solo founder &amp; Engineer</p>
+                        <p class="proj-meta-val">Director</p>
                     </div>
                     <div class="proj-meta-cell">
                         <p class="proj-meta-key">Timeline</p>
-                        <p class="proj-meta-val">2025 – Present</p>
+                        <p class="proj-meta-val">2026</p>
                     </div>
                     <div class="proj-meta-cell">
                         <p class="proj-meta-key">Stack</p>
-                        <p class="proj-meta-val">Electron · Vue 3 · Tailwind · Gemini</p>
+                        <p class="proj-meta-val">Tauri · Vue 3 · Tailwind · Gemini</p>
                     </div>
                 </div>
 
                 <div class="proj-block">
-                    <p class="proj-block-label">Core Features (MVP)</p>
+                    <p class="proj-block-label">Core Features</p>
                     <ul class="feature-list">
-                        <li>Natural language → SQL query generation</li>
-                        <li>AI query explanation for onboarding &amp; learning</li>
-                        <li>Multi-database support (PG, MySQL, MongoDB, SQLite)</li>
-                        <li>IDE-style interface with schema explorer</li>
-                        <li>Connection management with encrypted credentials</li>
-                        <li>Query history and saved snippets</li>
-                    </ul>
-                </div>
-
-                <div class="proj-block">
-                    <p class="proj-block-label">Key Engineering Challenges</p>
-                    <ul class="feature-list">
-                        <li>AI token cost optimisation across query volumes</li>
-                        <li>Cross-database query normalisation layer</li>
-                        <li>Electron IPC architecture for secure DB connections</li>
-                        <li>Context-aware prompt engineering for schema-aware AI</li>
+                        <li>Works with PostgreSQL, MySQL, SQLite, MongoDB, MariaDB and CockroachDB</li>
+                        <li>Browse, filter, sort and follow foreign keys in both directions</li>
+                        <li>Assistant that writes and explains queries against your real schema</li>
+                        <li>Health reports: missing or unused indexes, wrong column types and unused columns</li>
+                        <li>Query editor with schema autocomplete, snippets and EXPLAIN plans drawn as a tree</li>
+                        <li>Import, export, dump and restore, and copying tables across engines</li>
+                        <li>SSH tunnels and TLS, with passwords kept in the system keychain</li>
+                        <li>Per-connection assistant privacy: schema only, with statistics, or masked sample rows</li>
                     </ul>
                 </div>
 
                 <div class="proj-block">
                     <p class="proj-block-label">Technologies</p>
                     <div class="tech-chips">
-                        <span class="tech-chip primary">Electron</span>
+                        <span class="tech-chip primary">Tauri</span>
                         <span class="tech-chip primary">Vue 3</span>
                         <span class="tech-chip primary">Google Gemini</span>
                         <span class="tech-chip">Tailwind CSS</span>
@@ -1427,6 +1425,8 @@
                         <span class="tech-chip">MySQL</span>
                         <span class="tech-chip">MongoDB</span>
                         <span class="tech-chip">SQLite</span>
+                        <span class="tech-chip">MariaDB</span>
+                        <span class="tech-chip">CockroachDB</span>
                         <span class="tech-chip">Node.js</span>
                     </div>
                 </div>
